@@ -18,7 +18,7 @@ import com.example.service.StudentService;
 import com.example.model.Student;
 @RestController
 @RequestMapping("/students")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = "https://student-management-frontend-omega-five.vercel.app")
 public class StudentController {
 	
 	private final StudentService service;
